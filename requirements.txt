@@ -1,0 +1,16 @@
+# Core MCP server/client
+mcp[cli]>=1.13.0
+
+# Free web search backend for the custom MCP tool
+ddgs>=9.0.0
+
+# Validation / structured response models
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# PydanticAI MCP client agent
+pydantic-ai-slim[mcp,openai]>=1.0.0
+
+# CrewAI + MCP integration
+crewai>=0.193.0
+crewai-tools[mcp]>=1.7.0
