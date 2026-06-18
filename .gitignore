@@ -1,0 +1,26 @@
+
+
+@"
+.venv/
+venv/
+env/
+
+__pycache__/
+*.pyc
+
+.env
+.env.local
+
+.vscode/
+
+*.log
+
+*.mp4
+*.mov
+*.avi
+*.zip
+*.tar
+*.gz
+
+.ipynb_checkpoints/
+"@ | Out-File -Encoding utf8 .gitignore
